@@ -1,0 +1,28 @@
+# Exact core environment recorded on the paper's RTX 4090 experiment machine.
+# Native packages are built from ../code/clm_gs as described in ../README.md.
+name: clm_gs
+channels:
+  - defaults
+dependencies:
+  - python=3.10.20
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - setuptools==80.10.2
+      - wheel==0.46.3
+      - torch==2.6.0+cu124
+      - torchvision==0.21.0+cu124
+      - torchaudio==2.6.0+cu124
+      - torchmetrics==1.9.0
+      - numpy==2.2.6
+      - numba==0.64.0
+      - scipy==1.15.3
+      - imageio==2.37.3
+      - opencv-python==4.13.0.92
+      - pillow==12.0.0
+      - plyfile==1.1.3
+      - psutil==7.2.2
+      - tqdm==4.67.3
+      - ninja==1.13.0
+      - pandas==2.3.3
+      - matplotlib==3.10.8

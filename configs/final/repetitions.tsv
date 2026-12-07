@@ -1,0 +1,7 @@
+backend	repetition	experiment_seed
+CLM-GS	run_1	0
+CLM-GS	run_2	1
+CLM-GS	run_3	2
+Gs-SCale	run_1	42
+Gs-SCale	run_2	43
+Gs-SCale	run_3	44

@@ -1,0 +1,25 @@
+# Python and native build products
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Local datasets and experiment outputs
+/data/
+/datasets/
+/repetitions/
+/results/
+/outputs/
+/logs/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.venv/
+.vscode/
+.DS_Store

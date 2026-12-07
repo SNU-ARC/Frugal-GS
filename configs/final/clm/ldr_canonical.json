@@ -1,0 +1,8 @@
+{
+  "reorder_method": "ours",
+  "reorder_window": 15,
+  "reorder_cos_threshold": 0.9,
+  "reorder_overlap_min_ratio": 0.1,
+  "reorder_start_points": 8,
+  "reorder_random_seed": 1
+}

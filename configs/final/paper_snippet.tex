@@ -1,0 +1,27 @@
+\paragraph{Complete hyperparameter configurations.}
+We provide the complete final configuration for every evaluated
+scene--method pair as machine-readable files in the supplementary material
+under \texttt{configs/final/}. This comprises 24 CLM-GS configurations
+(six scenes and four variants) and 12 GS-Scale configurations (six scenes
+and two variants). We use the final paper-facing identifiers
+\texttt{clm}, \texttt{clm\_ldr}, \texttt{clm\_asa},
+\texttt{clm\_ldr\_asa}, \texttt{gs\_scale}, and
+\texttt{gs\_scale\_asa}, where LDR and ASA correspond to the implementation
+flags \texttt{--dataset\_reordering} and
+\texttt{--partial\_sparse\_adam}, respectively. The CLM-GS
+\texttt{args.json} and GS-Scale
+\texttt{cfg.yml} files are the configuration snapshots produced after
+applying defaults, scene presets, and command-line overrides. The shared
+LDR parameters omitted by the CLM-GS serializer are recorded in
+\texttt{configs/final/clm/ldr\_canonical.json} and passed explicitly by the
+launcher. In particular, the paper viewpoint-diversity threshold
+$\tau_{\mathrm{div}}=0.1$ is implemented as the equivalent maximum cosine
+similarity $0.9$, since diversity is one minus cosine similarity. Together
+these files record all training, optimizer, MCMC-refinement, data,
+evaluation, scene-specific, and LDR parameters; the associated trainer and
+environment-level snapshot seed are listed in
+\texttt{configs/final/manifest.tsv}, and all repetition seeds are listed in
+\texttt{configs/final/repetitions.tsv}. Both implementations run for
+200,000 iterations and perform MCMC refinement through iteration 25,000.
+The complete launch procedure is provided in
+\texttt{run\_full\_quality\_eval.sh}.
